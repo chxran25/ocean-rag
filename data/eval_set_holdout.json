@@ -1,0 +1,472 @@
+{
+  "version": "holdout-draft-1",
+  "created": "2026-10-22",
+  "notes": "Held-out questions for checking that pipeline changes generalise. Do NOT tune settings on these; run them only to confirm a change chosen on eval_set.json. Drafted by Claude from the cleaned page text; every key_fact was checked to appear on its cited page(s). Please review the questions and answers before relying on them.",
+  "questions": [
+    {
+      "id": "h01",
+      "question": "What lead time was each LSTM model originally trained to predict, before the lag adjustment?",
+      "answer": "Each model was set up to predict daily-averaged SLA with a 7 d lead.",
+      "key_facts": ["7 d"],
+      "sources": [{ "doc": "athul2025", "pdf_page": 4 }],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h02",
+      "question": "How large were the phase lags in the LSTM predictions after training?",
+      "answer": "Lags ranged from 2 to 6 days across all grids.",
+      "key_facts": ["2–6 d"],
+      "sources": [{ "doc": "athul2025", "pdf_page": 4 }],
+      "type": "numeric",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h03",
+      "question": "What was the shape of the LSTM input features during the testing period?",
+      "answer": "(725, 18).",
+      "key_facts": ["725"],
+      "sources": [{ "doc": "athul2025", "pdf_page": 4 }],
+      "type": "numeric",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h04",
+      "question": "Which software package were the LSTM models built with?",
+      "answer": "TensorFlow.",
+      "key_facts": ["TensorFlow"],
+      "sources": [{ "doc": "athul2025", "pdf_page": 4 }],
+      "type": "factual",
+      "difficulty": "easy"
+    },
+    {
+      "id": "h05",
+      "question": "Where did the wind forecasts used to compute the LSTM study's Ekman currents come from?",
+      "answer": "3-day wind forecasts from the National Centre for Medium Range Weather Forecasting.",
+      "key_facts": ["Medium Range"],
+      "sources": [{ "doc": "athul2025", "pdf_page": 4 }],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h06",
+      "question": "Which gridded current product were the LSTM and GLORYS surface currents compared against basin-wide, and over what depth was it averaged?",
+      "answer": "OSCAR near-surface currents, averaged over the top 30 m.",
+      "key_facts": ["OSCAR", "30 m"],
+      "sources": [{ "doc": "athul2025", "pdf_page": 6 }],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h07",
+      "question": "By how much is the GLORYS SLA RMSE larger than the LSTM RMSE across the domain?",
+      "answer": "By 3–4 cm.",
+      "key_facts": ["3–4 cm"],
+      "sources": [{ "doc": "athul2025", "pdf_page": 5 }],
+      "type": "numeric",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h08",
+      "question": "How strongly do LSTM-SLA and GLORYS-SLA correlate with satellite altimetry?",
+      "answer": "LSTM exceeds 90% correlation; GLORYS drops to about 70% near the northeastern Arabian Sea.",
+      "key_facts": ["90%", "70%"],
+      "sources": [{ "doc": "athul2025", "pdf_page": 5 }],
+      "type": "numeric",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h09",
+      "question": "Above what correlation value are the SLA correlations in Figure 1 more than 95% significant?",
+      "answer": "0.074.",
+      "key_facts": ["0.074"],
+      "sources": [{ "doc": "athul2025", "pdf_page": 5 }],
+      "type": "numeric",
+      "difficulty": "hard"
+    },
+    {
+      "id": "h10",
+      "question": "What are the resolution and accuracy of the surface current measurements from the OMNI buoys?",
+      "answer": "Resolution of 1 cm/s and accuracy of 5 mm/s, measured every hour.",
+      "key_facts": ["1 cm", "5 mm"],
+      "sources": [{ "doc": "athul2025", "pdf_page": 7 }],
+      "type": "numeric",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h11",
+      "question": "How finely and how far offshore does the HF-RADAR measure surface currents?",
+      "answer": "Every 6 km, up to 200 km from the coast.",
+      "key_facts": ["6 km", "200 km"],
+      "sources": [{ "doc": "athul2025", "pdf_page": 7 }],
+      "type": "numeric",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h12",
+      "question": "How much did assimilating the forecasted surface currents (ML-ROMS) improve the RMSE of currents at 25 m?",
+      "answer": "About 0.15 m/s for the zonal and 0.1 m/s for the meridional current.",
+      "key_facts": ["0.15 m", "0.1 m"],
+      "sources": [{ "doc": "athul2025", "pdf_page": 8 }],
+      "type": "numeric",
+      "difficulty": "hard"
+    },
+    {
+      "id": "h13",
+      "question": "Where was the ADCP used to evaluate ML-ROMS subsurface currents located?",
+      "answer": "At 85.8°E, 19.4°N off the east coast of India.",
+      "key_facts": ["85.8", "19.4"],
+      "sources": [{ "doc": "athul2025", "pdf_page": 8 }],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h14",
+      "question": "How does the operational OP-ROMS system assimilate observations?",
+      "answer": "It assimilates SLA, SST, temperature and salinity with LETKF every 5 days.",
+      "key_facts": ["LETKF", "5 d"],
+      "sources": [{ "doc": "athul2025", "pdf_page": 8 }],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h15",
+      "question": "What mean climatological thermocline depth is mentioned in the ML-ROMS comparison?",
+      "answer": "72 m, from World Ocean Atlas monthly climatology.",
+      "key_facts": ["72 m"],
+      "sources": [{ "doc": "athul2025", "pdf_page": 8 }],
+      "type": "numeric",
+      "difficulty": "easy"
+    },
+    {
+      "id": "h16",
+      "question": "What is the INCOIS contribution number of the LSTM sea level paper?",
+      "answer": "587.",
+      "key_facts": ["587"],
+      "sources": [{ "doc": "athul2025", "pdf_page": 9 }],
+      "type": "factual",
+      "difficulty": "easy"
+    },
+    {
+      "id": "h17",
+      "question": "What tool do the LSTM paper's authors say was used to improve parts of the writing?",
+      "answer": "ChatGPT.",
+      "key_facts": ["ChatGPT"],
+      "sources": [{ "doc": "athul2025", "pdf_page": 9 }],
+      "type": "factual",
+      "difficulty": "easy"
+    },
+    {
+      "id": "h18",
+      "question": "What errors did the hybrid VMD–EEMD–LSTM model achieve for sea level near the Dutch coast?",
+      "answer": "RMSE 47.2 mm, MAE 33.3 mm and R2 0.9.",
+      "key_facts": ["47.2 mm", "33.3 mm"],
+      "sources": [{ "doc": "athul2025", "pdf_page": 3 }],
+      "type": "numeric",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h19",
+      "question": "What lead time and overall RMSE did the HIDRA deep-learning model achieve in the northern Adriatic?",
+      "answer": "A 72 h lead time with 10.8 cm RMSE overall (20.2 cm during storm surges).",
+      "key_facts": ["72 h", "10.8 cm"],
+      "sources": [{ "doc": "athul2025", "pdf_page": 3 }],
+      "type": "numeric",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h20",
+      "question": "What was the magnitude of the earthquake that caused the 2004 Indian Ocean tsunami?",
+      "answer": "Mw 9.2, northwest of Sumatra.",
+      "key_facts": ["9.2"],
+      "sources": [{ "doc": "shenoi2020", "pdf_page": 2 }],
+      "type": "numeric",
+      "difficulty": "easy"
+    },
+    {
+      "id": "h21",
+      "question": "What are the three requirements of a tsunami early warning system according to Shenoi et al.?",
+      "answer": "An efficient system to detect and warn, a fail-proof communication system to disseminate warnings, and a community-level mitigation system.",
+      "key_facts": ["detect", "communication", "mitigation"],
+      "sources": [{ "doc": "shenoi2020", "pdf_page": 2 }],
+      "type": "summary",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h22",
+      "question": "How long is a coastal forecast zone, and how are the zones laid out?",
+      "answer": "About 50 km of coast each, mapped to coincide with district boundaries.",
+      "key_facts": ["50 km", "district boundaries"],
+      "sources": [{ "doc": "shenoi2020", "pdf_page": 3 }],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h23",
+      "question": "Along which bathymetry contour are the coastal forecast segments defined?",
+      "answer": "The 30 m bathymetry contour.",
+      "key_facts": ["30 m"],
+      "sources": [{ "doc": "shenoi2020", "pdf_page": 3 }],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h24",
+      "question": "Which law is used to map the expected tsunami threat to the coastal forecast zones?",
+      "answer": "Green's law.",
+      "key_facts": ["Green"],
+      "sources": [{ "doc": "shenoi2020", "pdf_page": 3 }],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h25",
+      "question": "How many COMMs Tests have been conducted since March 2011, and how many countries took part?",
+      "answer": "18 tests involving 24 countries.",
+      "key_facts": ["18", "24"],
+      "sources": [{ "doc": "shenoi2020", "pdf_page": 5 }],
+      "type": "numeric",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h26",
+      "question": "How fine is the ADCIRC tsunami model mesh in shallow and deep water?",
+      "answer": "About 150 m in shallow water and about 20 km in deep water.",
+      "key_facts": ["150 m", "20 km"],
+      "sources": [{ "doc": "shenoi2020", "pdf_page": 6 }],
+      "type": "numeric",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h27",
+      "question": "How many Indian Ocean-wide IOWAVE tsunami mock exercises has ITEWS coordinated since 2009?",
+      "answer": "Five: IOWAVE-2009, 2011, 2014, 2016 and 2018.",
+      "key_facts": ["five", "2018"],
+      "sources": [{ "doc": "shenoi2020", "pdf_page": 6 }],
+      "type": "numeric",
+      "difficulty": "easy"
+    },
+    {
+      "id": "h28",
+      "question": "What did inverting the Paradip tide-gauge record show about the 2004 earthquake source?",
+      "answer": "The source length was roughly 30% greater than the initial estimate.",
+      "key_facts": ["30%"],
+      "sources": [{ "doc": "shenoi2020", "pdf_page": 5 }],
+      "type": "reasoning",
+      "difficulty": "hard"
+    },
+    {
+      "id": "h29",
+      "question": "What topography data replaced the inland topography in the ADCIRC inundation model?",
+      "answer": "CARTOSAT plus Airborne Laser Terrain Mapping (ALTM) data.",
+      "key_facts": ["CARTOSAT", "ALTM"],
+      "sources": [{ "doc": "shenoi2020", "pdf_page": 6 }],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h30",
+      "question": "How many global and national seismic stations does ITEWC use according to Manneela et al.?",
+      "answer": "About 350 global stations (IRIS, GSN, GEOFON) and 17 national stations.",
+      "key_facts": ["350", "17"],
+      "sources": [{ "doc": "manneela2016", "pdf_page": 2 }],
+      "type": "numeric",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h31",
+      "question": "What is the smallest earthquake magnitude ITEWC processes automatically anywhere on the globe?",
+      "answer": "Magnitude 4.0 and above.",
+      "key_facts": ["4.0"],
+      "sources": [{ "doc": "manneela2016", "pdf_page": 2 }],
+      "type": "numeric",
+      "difficulty": "easy"
+    },
+    {
+      "id": "h32",
+      "question": "What hypocenter location accuracy did ITEWC achieve for Indian Ocean earthquakes in 2012–2016?",
+      "answer": "20.93 km, against a target of within 30 km.",
+      "key_facts": ["20.93"],
+      "sources": [{ "doc": "manneela2016", "pdf_page": 3 }],
+      "type": "numeric",
+      "difficulty": "hard"
+    },
+    {
+      "id": "h33",
+      "question": "How often are tsunami advisories updated during an event?",
+      "answer": "At least hourly, or as conditions warrant, until the all-clear bulletin.",
+      "key_facts": ["hourly"],
+      "sources": [{ "doc": "manneela2016", "pdf_page": 3 }],
+      "type": "factual",
+      "difficulty": "easy"
+    },
+    {
+      "id": "h34",
+      "question": "Where are the two Central Receiving Stations of the ISGN?",
+      "answer": "One at ESSO-INCOIS, Hyderabad and one at the India Meteorological Department, New Delhi.",
+      "key_facts": ["Hyderabad", "New Delhi"],
+      "sources": [{ "doc": "manneela2016", "pdf_page": 4 }],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h35",
+      "question": "What did Ground Penetrating Radar profiles reveal along the Palshet coast?",
+      "answer": "A paleo-beach about 34 m from the present coastline, deposited by an extreme event linked to the 1854 cyclonic storm.",
+      "key_facts": ["34 m", "1854"],
+      "sources": [{ "doc": "manneela2016", "pdf_page": 7 }],
+      "type": "summary",
+      "difficulty": "hard"
+    },
+    {
+      "id": "h36",
+      "question": "How long a stretch of the Puri district coastline was studied for shoreline change?",
+      "answer": "142 km.",
+      "key_facts": ["142 km"],
+      "sources": [{ "doc": "manneela2016", "pdf_page": 7 }],
+      "type": "numeric",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h37",
+      "question": "What reference mean sea level convention do the DUACS products use, and what is the global mean SLA during the reference period?",
+      "answer": "The mean sea level averaged over 1993 is set to zero; the global mean SLA over 1993-2012 is about 2.5 cm.",
+      "key_facts": ["1993", "2.5"],
+      "sources": [{ "doc": "copernicus2021", "pdf_page": 17 }],
+      "type": "reasoning",
+      "difficulty": "hard"
+    },
+    {
+      "id": "h38",
+      "question": "Which ocean tide model is used in the C3S vDT2021 sea level product?",
+      "answer": "FES 2014 B.",
+      "key_facts": ["FES 2014"],
+      "sources": [{ "doc": "copernicus2021", "pdf_page": 12 }],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h39",
+      "question": "Which mean dynamic topography is used in the C3S sea level product?",
+      "answer": "CNES_CLS18, combined with CMEMS_2020 for the Mediterranean and Black Sea.",
+      "key_facts": ["CNES_CLS18"],
+      "sources": [{ "doc": "copernicus2021", "pdf_page": 13 }],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h40",
+      "question": "Are the DUACS L4 sea level products corrected for glacial isostatic adjustment (GIA)?",
+      "answer": "No, they are not corrected from GIA effects.",
+      "key_facts": ["not corrected"],
+      "sources": [{ "doc": "copernicus2021", "pdf_page": 13 }],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h41",
+      "question": "Which missions filled the gap in the C3S constellation after Envisat was lost in April 2012?",
+      "answer": "CryoSat-2, until SARAL/AltiKa delayed-time data became available in March 2013.",
+      "key_facts": ["CryoSat-2", "SARAL"],
+      "sources": [{ "doc": "copernicus2021", "pdf_page": 16 }],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h42",
+      "question": "During ERS-1's ice phase, which mission was the C3S product based on, and for how long?",
+      "answer": "On TOPEX/Poseidon only, for about 3.5 months.",
+      "key_facts": ["TOPEX/Poseidon", "3.5"],
+      "sources": [{ "doc": "copernicus2021", "pdf_page": 15 }],
+      "type": "factual",
+      "difficulty": "hard"
+    },
+    {
+      "id": "h43",
+      "question": "Which mission is expected to follow Jason-3 as the reference mission?",
+      "answer": "Sentinel-6 (Jason Continuity of Service), around 2022.",
+      "key_facts": ["Sentinel-6"],
+      "sources": [{ "doc": "copernicus2021", "pdf_page": 15 }],
+      "type": "factual",
+      "difficulty": "easy"
+    },
+    {
+      "id": "h44",
+      "question": "Where in each C3S file can you find which satellites were used to compute that map?",
+      "answer": "In the global attribute \"platform\".",
+      "key_facts": ["platform"],
+      "sources": [{ "doc": "copernicus2021", "pdf_page": 16 }],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h45",
+      "question": "Up to what latitude do the sea level maps nominally reach, and why?",
+      "answer": "About 82°, because of the satellites' orbital inclination (and ice coverage).",
+      "key_facts": ["82"],
+      "sources": [{ "doc": "copernicus2021", "pdf_page": 19 }],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h46",
+      "question": "How many seismic stations does the tsunami warning system use according to each of the two INCOIS papers?",
+      "answer": "Shenoi et al. say about 400 stations worldwide; Manneela et al. give about 350 global stations plus 17 national ones.",
+      "key_facts": ["400", "350"],
+      "sources": [
+        { "doc": "shenoi2020", "pdf_page": 2 },
+        { "doc": "manneela2016", "pdf_page": 2 }
+      ],
+      "type": "multi_doc",
+      "difficulty": "hard"
+    },
+    {
+      "id": "h47",
+      "question": "How quickly are earthquakes detected according to the two INCOIS papers?",
+      "answer": "Shenoi et al.: detection and the first bulletin within about 10 min; Manneela et al.: detection takes 3 to 8 minutes depending on network density.",
+      "key_facts": ["10 min", "3 to 8"],
+      "sources": [
+        { "doc": "shenoi2020", "pdf_page": 3 },
+        { "doc": "manneela2016", "pdf_page": 4 }
+      ],
+      "type": "multi_doc",
+      "difficulty": "hard"
+    },
+    {
+      "id": "h48",
+      "question": "What RMSE did the LSTM SLA forecast achieve in the South China Sea?",
+      "answer": "NOT_IN_DOCUMENTS",
+      "key_facts": [],
+      "sources": [],
+      "type": "unanswerable",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h49",
+      "question": "How many tsunami buoys does Indonesia operate in the Indian Ocean?",
+      "answer": "NOT_IN_DOCUMENTS",
+      "key_facts": [],
+      "sources": [],
+      "type": "unanswerable",
+      "difficulty": "medium"
+    },
+    {
+      "id": "h50",
+      "question": "What is the file naming convention for the near-real-time (NRT) Copernicus sea level files?",
+      "answer": "NOT_IN_DOCUMENTS (the guide only describes the delayed-time dt_global_twosat files).",
+      "key_facts": [],
+      "sources": [],
+      "type": "unanswerable",
+      "difficulty": "hard"
+    },
+    {
+      "id": "h51",
+      "question": "What dropout rate was used in the transformer model for SLA forecasting?",
+      "answer": "NOT_IN_DOCUMENTS",
+      "key_facts": [],
+      "sources": [],
+      "type": "unanswerable",
+      "difficulty": "medium"
+    }
+  ]
+}

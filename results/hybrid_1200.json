@@ -1,0 +1,24 @@
+{
+  "name": "hybrid_1200",
+  "settings": {
+    "chunk_size": 1200,
+    "overlap": 200,
+    "top_k": 5,
+    "retrieval": "hybrid",
+    "bm25_weight": 1.5,
+    "rerank": null,
+    "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "llm": "qwen3.5:9b",
+    "prompt_id": "fe288a9f"
+  },
+  "retrieval": {
+    "hit@1": 0.694,
+    "hit@3": 0.857,
+    "hit@5": 0.959,
+    "mrr": 0.794,
+    "recall@5": 0.918,
+    "allfacts@5": 0.898
+  },
+  "generation_avg": null,
+  "per_question": []
+}

@@ -1,0 +1,57 @@
+id,type,difficulty,score,abstained,answer
+q01,factual,easy,0.0,True,NOT_IN_DOCUMENTS
+q02,factual,easy,1.0,False,The LSTM SLA forecast covers the North Indian Ocean (NIO) region defined as 5°N–30°N; 45°E–100°E with a spatial resolution of ∼13 km.
+q03,factual,medium,0.75,False,"Each LSTM model uses the daily-averaged altimetry SLA over a 3 × 3 grid centered around the target grid point with a 2 d lookback period as inputs. This results in input features with a shape of (2916, 18) for every target grid point during the training period."
+q04,factual,easy,0.0,True,NOT_IN_DOCUMENTS
+q05,factual,medium,1.0,False,"The LSTM architecture consists of two LSTM layers, each with 50 units and ReLU activation, followed by dropout layers with a dropout rate of 0.2 to mitigate overfitting. The output from the second LSTM layer is fed into a dense layer with 25 units and ReLU activation, which is followed by a final dense layer with a single output neuron for regression. The network was trained using the Adam optimizer with a learning rate of 0.001, MSE as the loss function, for 50 epochs with a batch size of 32."
+q06,factual,medium,0.0,True,NOT_IN_DOCUMENTS
+q07,reasoning,hard,0.0,True,NOT_IN_DOCUMENTS
+q08,reasoning,hard,1.0,False,"The authors did not use the K-nearest neighbors and empirical mode decomposition approach because their attempt to predict daily-averaged SLA over the north Indian Ocean using this formalism was met with phase lags in the predictions exceeding the prediction horizon by several days, thereby rendering the framework ineffective."
+q09,factual,easy,1.0,False,"The LSTM SLA forecast was compared against the GLORYS12v1 (henceforth GLORYS) product, which has a high-resolution of approximately 9 km."
+q10,numeric,medium,1.0,False,"The LSTM SLA forecast achieved an RMSE of ∼2–4 cm across most of the domain. It was worst in isolated patches in the western Arabian Sea and the northwestern Bay of Bengal, where the RMSE reached up to ∼7 cm."
+q11,numeric,medium,0.5,True,"The context provides the KL divergence between LSTM and A VISO SLA as 0.0266 and for GLORYS as 1.8751. However, the context does not contain any information regarding ""symmetric uncertainty"" values.
+
+NOT_IN_DOCUMENTS"
+q12,numeric,hard,0.5,False,"When predicting an SLA of 0.015 m, the LSTM model achieves an accuracy rate of 96% (with observations lying within 0.015 ± 0.04 m). When it predicts a larger value (implied to be 0.33 m based on the context of ""larger"" values where accuracy decreases), the accuracy of the LSTM decreases to 67%."
+q13,factual,medium,0.6,False,"Forecast surface currents were validated against daily-averaged surface currents from twelve ocean moored buoy network (OMNI) distributed across the NIO and an HF-RADAR system deployed along the Tamil Nadu coast. The forecasted surface currents showed smaller RMS errors compared to GLORYS when validated against OSCAR near-surface currents, and their skills were comparable with the best available reanalysis when compared to in-situ observations both in the open ocean or shelf."
+q14,summary,medium,0.0,True,NOT_IN_DOCUMENTS
+q15,factual,easy,1.0,False,"The Indian Tsunami Early Warning System (ITEWS) was established in October 2007. It was created following the devastating tsunami on December 26, 2004, which occurred after a massive earthquake of magnitude Mw 9.2 northwest of Sumatra, Indonesia. The system was established because no early warning system existed in the Indian Ocean at that time, and the large devastation and unprecedented loss of life could have been avoided with such a system."
+q16,numeric,easy,1.0,False,"The 2004 Indian Ocean tsunami killed more than 228,000 people and caused damages over USD 10 billion."
+q17,factual,easy,1.0,False,The two subduction zones near India that can generate tsunamigenic earthquakes are the Andaman–Nicobar–Java–Sumatra coast on the eastern side and the Makran coast on the north-western side.
+q18,factual,medium,1.0,False,"The bottom pressure recorders (BPRs) on tsunami buoys can sense sea level variations accurate to 2 mm. This accuracy is sufficient because it is much higher than the normal height of tsunami waves in the deep ocean, which range from 5–10 cm."
+q19,factual,medium,0.8,False,A 'unit source' is a segment representing a 7.5 Mw earthquake with a rupture length of 100 km and 50 km width with slip of 1 m.
+q20,factual,easy,1.0,False,TUNAMI-N2
+q21,numeric,easy,1.0,False,"The IOC/UNESCO target time for the first earthquake bulletin is 10 minutes, and the target time for the first threat assessment bulletin is 20 minutes."
+q22,factual,medium,1.0,False,Factor of 2
+q23,numeric,medium,0.0,True,NOT_IN_DOCUMENTS
+q24,factual,medium,0.3333333333333333,False,Email seems to be the most efficient way.
+q25,factual,medium,1.0,False,"The ADCIRC model is used for tsunami inundation prediction, and it uses 30 arc-sec GEBCO data."
+q26,factual,easy,1.0,False,ITEWC was recognized as a Tsunami Service Provider (TSP) in October 2012 for 28 Indian Ocean rim countries.
+q27,factual,medium,1.0,False,"The Indian Seismic and GNSS Network (ISGN) is a project taken up by ESSO-INCOIS to integrate existing seismic and GNSS stations in India through VSAT connectivity and establish a permanent network of strong motion accelerometers and GNSS receivers. Currently, the network provides data from 130 stations (100 seismic and 30 GNSS), with a design capacity to be enhanced up to 500 stations in the future."
+q28,reasoning,hard,0.6666666666666666,False,"Near-field GNSS data is useful because it helps overcome the limitation of waiting for a longer time period (up to 30 minutes) to gather seismic data, allowing for quicker estimation of moment magnitude and source parameters from displacements compared to using seismic waveform data alone."
+q29,multi_doc,hard,0.6666666666666666,False,"For mainland India, there is a minimum of 1.5 hours for disaster management officials to act, whereas for the Andaman & Nicobar Islands, the tsunami wave arrival time could be less than 20 minutes."
+q30,multi_doc,hard,1.0,False,"The ESSO-INCOIS network comprises seven tsunami buoys and twenty one tide gauge stations. Currently, four new tsunami buoys and ten additional tide gauge stations are also deployed."
+q31,numeric,medium,0.0,True,NOT_IN_DOCUMENTS
+q32,summary,hard,0.2,False,"Paleo-tsunami studies revealed that the Andaman-Arakan segment is capable of generating mega subduction zone earthquakes and transoceanic tsunamis, while sedimentological studies along with dating of cores showed that the eastern segment of the Makran subduction zone is currently more active than the western segment."
+q33,factual,easy,0.25,False,Absolute Dynamic Topography
+q34,unanswerable,medium,1.0,True,NOT_IN_DOCUMENTS
+q35,unanswerable,easy,1.0,True,NOT_IN_DOCUMENTS
+q36,factual,easy,1.0,False,"The Sea Level Anomaly (SLA) is the anomaly of the signal around the mean component, deduced from the difference between Sea Surface Height (SSH) and Mean Sea Surface (MSSN): SLAN = SSH – MSSN. It is also defined as the sea surface height above mean sea surface."
+q37,factual,medium,1.0,False,The NetCDF variable names for geostrophic velocities are 'ugosa' and 'vgosa'.
+q38,factual,medium,0.0,True,NOT_IN_DOCUMENTS
+q39,numeric,medium,0.0,True,NOT_IN_DOCUMENTS
+q40,factual,easy,0.0,True,NOT_IN_DOCUMENTS
+q41,factual,easy,0.0,True,NOT_IN_DOCUMENTS
+q42,factual,easy,1.0,False,days since 1950-01-01 00:00:00
+q43,reasoning,medium,0.5,False,"The `tpa_correction` variable is a correction that can be added to the gridded Sea Level Anomaly (SLA) to correct for the observed instrumental drift during the lifetime of the TOPEX-A mission. It is null after this period. This global correction should be applied *a posteriori* (and not before) on the global mean sea level estimate derived from the gridded sea level map. It can be applied at regional or local scale as a best estimate, since the regional variation of the instrumental drift is unknown."
+q44,factual,medium,1.0,False,"The `flag_ice` variable indicates an Ice Flag based on CDR OSI SAF products until 2016 (OSI-450) and Interim products from 2016 (OSI-430-b), corresponding to the limit of 15% in sea ice concentration."
+q45,factual,medium,1.0,False,"The reference missions in the C3S sea level product are TOPEX/Poseidon, Jason-1, Jason-2, and Jason-3."
+q46,reasoning,hard,1.0,False,"The C3S product uses a stable number of altimeters (specifically a two-satellite constellation) to ensure the long-term stability of the ocean observation system and the retrieval of long-term variability, which is not achieved when using all satellites available throughout the altimeter period."
+q47,summary,hard,1.0,False,"Along-track altimeter measurements are turned into gridded maps using an optimal interpolation method following Ducet et al. (2000) and Le Traon et al. (2003). This procedure involves removing global and regional inter-mission biases, cross-calibrating along-track measurements to reduce long wavelength errors and consider geographically-correlated errors, removing along-track high frequency aliased signals, filtering data with a 65km cut-off length low-pass filter, and subsampling along-track measurements by keeping one point out of two."
+q48,factual,hard,0.0,True,NOT_IN_DOCUMENTS
+q49,factual,medium,0.6666666666666666,False,"The daily time series begins on 01/01/1993, and new data are added approximately 3 times per year."
+q50,multi_doc,hard,0.5,False,The AVISO SLA used in the LSTM study has a grid resolution of (0.125◦ × 0.125◦). The provided context does not contain information regarding the grid resolution of the C3S vDT2021 product.
+q51,multi_doc,hard,0.0,False,"Based on the provided context, geostrophic currents derived from SLA (altimetry) are part of a sum that approximates surface currents alongside Ekman components. The text notes that when forecasted surface currents are computed using these geostrophic currents (from forecasted SLA) and estimated Ekman currents (from forecasted winds), they **""neglect contributions from Stommel shear dynamics, surface buoyancy gradients etc.""**
+
+The LSTM paper **acknowledges this limitation**, as it explicitly states that the forecasted surface currents ""therefore neglect contributions from Stommel shear dynamics, surface buoyancy gradients etc."" while contrasting this with GLORYS, which includes all known contributions."
+q52,unanswerable,medium,1.0,True,NOT_IN_DOCUMENTS

@@ -1,0 +1,382 @@
+{
+  "name": "baseline",
+  "settings": {
+    "chunk_size": 800,
+    "overlap": 150,
+    "top_k": 5,
+    "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "llm": "qwen3.5:9b"
+  },
+  "retrieval": {
+    "hit@1": 0.49,
+    "hit@3": 0.776,
+    "hit@5": 0.816
+  },
+  "generation_avg": 0.633,
+  "per_question": [
+    {
+      "id": "q01",
+      "type": "factual",
+      "difficulty": "easy",
+      "score": 0.0,
+      "abstained": true
+    },
+    {
+      "id": "q02",
+      "type": "factual",
+      "difficulty": "easy",
+      "score": 1.0,
+      "abstained": false
+    },
+    {
+      "id": "q03",
+      "type": "factual",
+      "difficulty": "medium",
+      "score": 0.75,
+      "abstained": false
+    },
+    {
+      "id": "q04",
+      "type": "factual",
+      "difficulty": "easy",
+      "score": 0.0,
+      "abstained": true
+    },
+    {
+      "id": "q05",
+      "type": "factual",
+      "difficulty": "medium",
+      "score": 1.0,
+      "abstained": false
+    },
+    {
+      "id": "q06",
+      "type": "factual",
+      "difficulty": "medium",
+      "score": 0.0,
+      "abstained": true
+    },
+    {
+      "id": "q07",
+      "type": "reasoning",
+      "difficulty": "hard",
+      "score": 0.0,
+      "abstained": true
+    },
+    {
+      "id": "q08",
+      "type": "reasoning",
+      "difficulty": "hard",
+      "score": 1.0,
+      "abstained": false
+    },
+    {
+      "id": "q09",
+      "type": "factual",
+      "difficulty": "easy",
+      "score": 1.0,
+      "abstained": false
+    },
+    {
+      "id": "q10",
+      "type": "numeric",
+      "difficulty": "medium",
+      "score": 1.0,
+      "abstained": false
+    },
+    {
+      "id": "q11",
+      "type": "numeric",
+      "difficulty": "medium",
+      "score": 0.5,
+      "abstained": true
+    },
+    {
+      "id": "q12",
+      "type": "numeric",
+      "difficulty": "hard",
+      "score": 0.5,
+      "abstained": false
+    },
+    {
+      "id": "q13",
+      "type": "factual",
+      "difficulty": "medium",
+      "score": 0.6,
+      "abstained": false
+    },
+    {
+      "id": "q14",
+      "type": "summary",
+      "difficulty": "medium",
+      "score": 0.0,
+      "abstained": true
+    },
+    {
+      "id": "q15",
+      "type": "factual",
+      "difficulty": "easy",
+      "score": 1.0,
+      "abstained": false
+    },
+    {
+      "id": "q16",
+      "type": "numeric",
+      "difficulty": "easy",
+      "score": 1.0,
+      "abstained": false
+    },
+    {
+      "id": "q17",
+      "type": "factual",
+      "difficulty": "easy",
+      "score": 1.0,
+      "abstained": false
+    },
+    {
+      "id": "q18",
+      "type": "factual",
+      "difficulty": "medium",
+      "score": 1.0,
+      "abstained": false
+    },
+    {
+      "id": "q19",
+      "type": "factual",
+      "difficulty": "medium",
+      "score": 0.8,
+      "abstained": false
+    },
+    {
+      "id": "q20",
+      "type": "factual",
+      "difficulty": "easy",
+      "score": 1.0,
+      "abstained": false
+    },
+    {
+      "id": "q21",
+      "type": "numeric",
+      "difficulty": "easy",
+      "score": 1.0,
+      "abstained": false
+    },
+    {
+      "id": "q22",
+      "type": "factual",
+      "difficulty": "medium",
+      "score": 1.0,
+      "abstained": false
+    },
+    {
+      "id": "q23",
+      "type": "numeric",
+      "difficulty": "medium",
+      "score": 0.0,
+      "abstained": true
+    },
+    {
+      "id": "q24",
+      "type": "factual",
+      "difficulty": "medium",
+      "score": 0.3333333333333333,
+      "abstained": false
+    },
+    {
+      "id": "q25",
+      "type": "factual",
+      "difficulty": "medium",
+      "score": 1.0,
+      "abstained": false
+    },
+    {
+      "id": "q26",
+      "type": "factual",
+      "difficulty": "easy",
+      "score": 1.0,
+      "abstained": false
+    },
+    {
+      "id": "q27",
+      "type": "factual",
+      "difficulty": "medium",
+      "score": 1.0,
+      "abstained": false
+    },
+    {
+      "id": "q28",
+      "type": "reasoning",
+      "difficulty": "hard",
+      "score": 0.6666666666666666,
+      "abstained": false
+    },
+    {
+      "id": "q29",
+      "type": "multi_doc",
+      "difficulty": "hard",
+      "score": 0.6666666666666666,
+      "abstained": false
+    },
+    {
+      "id": "q30",
+      "type": "multi_doc",
+      "difficulty": "hard",
+      "score": 1.0,
+      "abstained": false
+    },
+    {
+      "id": "q31",
+      "type": "numeric",
+      "difficulty": "medium",
+      "score": 0.0,
+      "abstained": true
+    },
+    {
+      "id": "q32",
+      "type": "summary",
+      "difficulty": "hard",
+      "score": 0.2,
+      "abstained": false
+    },
+    {
+      "id": "q33",
+      "type": "factual",
+      "difficulty": "easy",
+      "score": 0.25,
+      "abstained": false
+    },
+    {
+      "id": "q34",
+      "type": "unanswerable",
+      "difficulty": "medium",
+      "score": 1.0,
+      "abstained": true
+    },
+    {
+      "id": "q35",
+      "type": "unanswerable",
+      "difficulty": "easy",
+      "score": 1.0,
+      "abstained": true
+    },
+    {
+      "id": "q36",
+      "type": "factual",
+      "difficulty": "easy",
+      "score": 1.0,
+      "abstained": false
+    },
+    {
+      "id": "q37",
+      "type": "factual",
+      "difficulty": "medium",
+      "score": 1.0,
+      "abstained": false
+    },
+    {
+      "id": "q38",
+      "type": "factual",
+      "difficulty": "medium",
+      "score": 0.0,
+      "abstained": true
+    },
+    {
+      "id": "q39",
+      "type": "numeric",
+      "difficulty": "medium",
+      "score": 0.0,
+      "abstained": true
+    },
+    {
+      "id": "q40",
+      "type": "factual",
+      "difficulty": "easy",
+      "score": 0.0,
+      "abstained": true
+    },
+    {
+      "id": "q41",
+      "type": "factual",
+      "difficulty": "easy",
+      "score": 0.0,
+      "abstained": true
+    },
+    {
+      "id": "q42",
+      "type": "factual",
+      "difficulty": "easy",
+      "score": 1.0,
+      "abstained": false
+    },
+    {
+      "id": "q43",
+      "type": "reasoning",
+      "difficulty": "medium",
+      "score": 0.5,
+      "abstained": false
+    },
+    {
+      "id": "q44",
+      "type": "factual",
+      "difficulty": "medium",
+      "score": 1.0,
+      "abstained": false
+    },
+    {
+      "id": "q45",
+      "type": "factual",
+      "difficulty": "medium",
+      "score": 1.0,
+      "abstained": false
+    },
+    {
+      "id": "q46",
+      "type": "reasoning",
+      "difficulty": "hard",
+      "score": 1.0,
+      "abstained": false
+    },
+    {
+      "id": "q47",
+      "type": "summary",
+      "difficulty": "hard",
+      "score": 1.0,
+      "abstained": false
+    },
+    {
+      "id": "q48",
+      "type": "factual",
+      "difficulty": "hard",
+      "score": 0.0,
+      "abstained": true
+    },
+    {
+      "id": "q49",
+      "type": "factual",
+      "difficulty": "medium",
+      "score": 0.6666666666666666,
+      "abstained": false
+    },
+    {
+      "id": "q50",
+      "type": "multi_doc",
+      "difficulty": "hard",
+      "score": 0.5,
+      "abstained": false
+    },
+    {
+      "id": "q51",
+      "type": "multi_doc",
+      "difficulty": "hard",
+      "score": 0.0,
+      "abstained": false
+    },
+    {
+      "id": "q52",
+      "type": "unanswerable",
+      "difficulty": "medium",
+      "score": 1.0,
+      "abstained": true
+    }
+  ]
+}
